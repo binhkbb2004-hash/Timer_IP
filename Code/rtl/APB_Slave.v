@@ -33,3 +33,4 @@ module APB_Slave(
 	assign pready = rd_en | wr_en;
 
 endmodule
+
